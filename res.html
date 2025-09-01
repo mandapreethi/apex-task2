@@ -1,0 +1,44 @@
+<!-- Add this in a separate file like layout.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+    header, footer {
+      background: teal;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    nav {
+      background: lightgray;
+      padding: 1rem;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      gap: 1rem;
+      padding: 1rem;
+    }
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>My Website</header>
+  <nav>Navigation</nav>
+  <main>
+    <aside>Sidebar</aside>
+    <section>Main Content</section>
+  </main>
+  <footer>Footer</footer>
+</body>
+</html>
